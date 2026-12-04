@@ -43,6 +43,9 @@ A simple desktop-based Weight Converter application developed using Python and T
    ```bash
    python "weight calculator python.py"
    ```
+## Application Preview
+
+![Weight Converter Application](<Weight Converter Output.png>)
 
 ## Learning Outcomes
 
